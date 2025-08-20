@@ -1,0 +1,16 @@
+<h1>sign in</h1>
+<%= form_with url: sign_in_path, method: :post , scope: :session do |form| %>
+     <div class="mb-3">
+    <%= form.label :email %>
+    <%= form.text_field :email, class: "form-control", placeholder: "example@email.com" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :password %>
+    <%= form.password_field :password, class: "form-control", placeholder: "........" %>
+  </div>
+  <%= link_to "Forgot you password?" , password_reset_path %>
+  <div class="mb-3">
+    <%= form.submit "Sign in", class: "btn btn-primary" %>
+  </div>
+    <%end%>

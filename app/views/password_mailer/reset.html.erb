@@ -1,0 +1,5 @@
+Hi <%= params[:user].email %> , 
+
+someone requested a password reet if it was you , you have 15 minutes before you die.
+here is the link**************************************
+<%= link_to "reset password" , password_reset_edit_url(token: @token) %>
